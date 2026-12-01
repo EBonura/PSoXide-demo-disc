@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "pressing": "v0.60-private",
-  "note": "PSoXide Demo Disc v0.60 Private (local, never published). Scene-core edition release/scene/private-v0.60.ini is the pressing input; this file is its record. Quake removed (Manny, 2026-12-01); every other program stays.",
+  "note": "Private v0.60, Quake removed; every row is the tip of its game's main. Record of release/scene/private-v0.60.ini.",
   "programs": [
     {
       "name": "PSOXIDE ARCADE",
@@ -10,38 +10,34 @@
       "sdk": "80d432926e69",
       "bin_sha256": "ca7fec2040803654254417ac08a7a043a1e43ca800372bee7912cef034fff458",
       "sectors": 18584,
-      "image": "~/Desktop/repos/campaign-2026-10-15/itch-1123/arcade-1124/keep/4a0a550bbecd/psoxide-arcade.cue",
-      "build": "landed build as in the v0.59 edition"
+      "build": ""
     },
     {
       "name": "CELESTE COLLECTION",
-      "version": "0.2.8",
+      "version": "0.2.9",
       "commit": "2b3cba8714addf41b7a040db34f23a63db27e4e7",
       "sdk": "80d432926e69",
       "bin_sha256": "9a9b86392cae1501edfbdc2af89912dd98fc3671414a7ef8bf520125d169578e",
       "sectors": 1024,
-      "image": "~/Downloads/ps1 games/Celeste Classic Collection.cue",
-      "build": "v0.60 pressing: library install, celeste-collection-psx main 2b3cba8714ad on SDK 80d432926e69"
+      "build": "v0.60 pressing: celeste-collection-psx main 2b3cba8714ad on SDK 80d432926e69, library install; VERSION 0.2.9"
     },
     {
       "name": "NITROXIDE",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "commit": "186762e994ff",
       "sdk": "80d432926e69",
       "bin_sha256": "5a2bd8f70fb81161412f19448c6030eb2b1b6c0ed024c829abef328ff6ff8783",
       "sectors": 36174,
-      "image": "~/Downloads/ps1 games/NitroXide.cue",
-      "build": "v0.60 pressing: library install, nitroxide main 186762e994ff on SDK 80d432926e69"
+      "build": "v0.60 pressing: nitroxide main 186762e994ff on SDK 80d432926e69, library install; CHANGELOG 0.6.1 (the repin in search-adopt-1130 had not landed on main)"
     },
     {
       "name": "VOXIDE",
-      "version": "0.4.1",
-      "commit": "56f12866038506e674febe248f4e3f0daf5088f3",
-      "sdk": "80d432926e69",
-      "bin_sha256": "a02712375f8bd2f9f65cbb4407410f87c9d38b3d8370b5ad43be326e3fb1c6a1",
+      "version": "0.4.2",
+      "commit": "7e16db8db79ca9cf481848b6e26259e920d8d459",
+      "sdk": "270dabca7b91",
+      "bin_sha256": "d3af2ab354c6367a20c5d68ef11dee856c80e0f31e13a924187566f507c2330f",
       "sectors": 13464,
-      "image": "~/Downloads/ps1 games/VoXide.cue",
-      "build": "v0.60 pressing: library install, voxide main 56f128660385 on SDK 80d432926e69"
+      "build": "v0.60 pressing: voxide main 7e16db8db79c on SDK 270dabca7b91, kept landed ship disc (bin d3af2ab354c6), full tier PASS result f0ec618e6790; VERSION 0.4.2"
     },
     {
       "name": "SPLAT DEMO",
@@ -50,8 +46,7 @@
       "sdk": "80d432926e69",
       "bin_sha256": "e0358ea3a0ffb0645d2c723cc438f760f2d305f84a628397c0fcc85b02deeb86",
       "sectors": 1915,
-      "image": "~/Desktop/repos/campaign-2026-10-15/itch-1123/small-1124/keep/285c7b204dae/splat-demo.cue",
-      "build": "landed build as in the v0.59 edition"
+      "build": ""
     },
     {
       "name": "WIPEOUT PSOXIDE",
@@ -60,7 +55,6 @@
       "sdk": "270dabca7b91",
       "bin_sha256": "16163d6181c941258b9422edec5c845c3542351b4382fefca3771a8a05a6826b",
       "sectors": 73784,
-      "image": "~/Desktop/repos/campaign-2026-10-15/search-adopt-1130/keep/f390bfdb0f29/wipeout-psx.cue",
       "build": "v0.60 pressing: wipeout-psx main f390bfdb0f29 on SDK 270dabca7b91; keep disc = library install 16163d6181c9"
     },
     {
@@ -70,7 +64,6 @@
       "sdk": "80d432926e69",
       "bin_sha256": "e59af4b2810599b1f734f01cf940d9753719f29433d9985ecc39be3136f33ab1",
       "sectors": 42772,
-      "image": "~/Desktop/repos/campaign-2026-10-15/hk-fix/keep/f97d6da4fce8/Hollow Knight (hk-psx).cue",
       "build": "v0.60 pressing: hk-psx main f97d6da4fce8 on SDK 80d432926e69, kept landed disc e59af4b28105 (library holds the older d3b54ca72138)"
     },
     {
@@ -80,7 +73,6 @@
       "sdk": "270dabca7b91",
       "bin_sha256": "7d9f3bb3ca8e98cdd0e13771d33a6f1939e77eb0e23b342efed2c25f2354d727",
       "sectors": 13220,
-      "image": "~/Desktop/repos/campaign-2026-10-15/search-adopt-1130/keep/176781be4bc5/cs-psx.cue",
       "build": "v0.60 pressing: cs-psx main 176781be4bc5 on SDK 270dabca7b91, kept landed disc (not installed)"
     },
     {
@@ -90,7 +82,6 @@
       "sdk": "270dabca7b91",
       "bin_sha256": "1370bd57545b0c08f95ad9daf9ce8d35655208ffee5458083387c50b144afea3",
       "sectors": 109848,
-      "image": "~/Desktop/repos/campaign-2026-10-15/search-adopt-1130/keep/2029ed6bbff9/hl-psx.cue",
       "build": "v0.60 pressing: hl-psx main 2029ed6bbff9 on SDK 270dabca7b91, clustered, library install 1370bd57545b"
     },
     {
@@ -100,7 +91,6 @@
       "sdk": "8d4ed952a816",
       "bin_sha256": "fc19237fc5285cc60773745be732ce5815bbb1031b6e691f0643fc07e7c85c53",
       "sectors": 6919,
-      "image": "~/Downloads/ps1 games/Ocarina of Time (oot-psx).cue",
       "build": "v0.60 pressing: oot-psx main 49d9504e2fed on SDK 8d4ed952a816, library install fc19237fc528"
     },
     {
@@ -110,8 +100,7 @@
       "sdk": "e27e5e8b1bea",
       "bin_sha256": "effae871c0c056bae03fe3e968101e84c878c724867d20c3b40e557ebf60ce21",
       "sectors": 9259,
-      "image": "~/Desktop/repos/campaign-2026-10-15/nms-repin-1123/keep/55d9d8ccfcb5/360x/360x.cue",
-      "build": "landed build as in the v0.59 edition"
+      "build": ""
     },
     {
       "name": "QD UP",
@@ -120,18 +109,16 @@
       "sdk": "e27e5e8b1bea",
       "bin_sha256": "aea08a00127e33559aa81ff4718f86cfe7394746a6a3ead516f518a1f571367e",
       "sectors": 2493,
-      "image": "~/Desktop/repos/campaign-2026-10-15/nms-repin-1123/keep/55d9d8ccfcb5/qdup/qdup.cue",
-      "build": "landed build as in the v0.59 edition"
+      "build": ""
     },
     {
       "name": "PSXCEL",
-      "version": "0.2.0",
-      "commit": "e357b2f82fdcecf32af9f146d705fe94b10b4728",
+      "version": "0.2.2",
+      "commit": "4cf12849ea209b0435917b0df9a461e9a80bfd72",
       "sdk": "80d432926e69",
       "bin_sha256": "75628b9f64390aed053ea86b6fb8d998762a46f445087ebfb48adfbbe3528ff7",
       "sectors": 1024,
-      "image": "~/Desktop/repos/campaign-2026-10-15/itch-1123/small-1124/keep/e357b2f82fdc/psxcel.cue",
-      "build": "landed build as in the v0.59 edition"
+      "build": "v0.60 pressing: psxcel main 4cf12849ea20 on SDK 80d432926e69, library install (bin 75628b9f6439); VERSION 0.2.2"
     }
   ],
   "removed": [
