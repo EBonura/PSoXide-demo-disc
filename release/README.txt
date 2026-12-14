@@ -1,4 +1,4 @@
-PSoXide Demo Disc v0.59
+PSoXide Demo Disc v0.61
 =======================
 
 A little of everything. One PlayStation disc.
@@ -6,6 +6,15 @@ A little of everything. One PlayStation disc.
 Choose from PSoXide Arcade, Celeste Classic Collection, NitroXide, VoXide,
 Splat Demo, Quake Shareware, 360X, QD Up and PSXcel. Arcade contains
 Breakout, Space Invaders and Magikaaaaarp Pong.
+
+What's new in v0.61
+-------------------
+- NitroXide 0.6.2 spends less time drawing cars by reusing the camera
+  transform and precomputing vertex offsets.
+- VoXide 0.4.3 uses less memory when saving and reports a full memory
+  card without retrying the write. Keep three blocks free when replacing
+  a large world so the previous save stays intact until the new one is ready.
+- The same nine games are available in the browser and on the BIN/CUE disc.
 
 What's new in v0.59
 -------------------

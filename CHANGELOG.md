@@ -1,5 +1,14 @@
 # Changelog
 
+What's new in v0.61
+-------------------
+- NitroXide 0.6.2 spends less time drawing cars by reusing the camera
+  transform and precomputing vertex offsets.
+- VoXide 0.4.3 uses less memory when saving and reports a full memory
+  card without retrying the write. Keep three blocks free when replacing
+  a large world so the previous save stays intact until the new one is ready.
+- The same nine games are available in the browser and on the BIN/CUE disc.
+
 ## Unreleased
 
 - The browser player pin (`web_player` in `release-components.json`) moves from emulator 410182ab to 03b8a0a0, PSoXide-emulator main: 480i shown from both fields, the home search box, restyled web notices, the controller popup, exact save states, and "Full controller settings" opening Settings > Controls from a game started on the shelf. The v0.59 web package was built from this exact revision.

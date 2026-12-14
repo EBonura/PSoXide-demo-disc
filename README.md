@@ -11,21 +11,20 @@ the PSoXide programs burned alongside it.
 | --- | --- |
 | [![Demo Disc outer carousel](assets/readme/v028-carousel.png)](assets/readme/v028-carousel.png) | [![PSoXide Arcade selector](assets/readme/arcade-selector.png)](assets/readme/arcade-selector.png) |
 
-| Current Cortex Ignition project |
-| --- |
-| [![Current Cortex Ignition gameplay](assets/readme/cortex-current.png)](assets/readme/cortex-current.png) |
-
-```bash
-make press-public  VERSION=v0.52   # the Public disc (itch), into build/press/v0.52/public
-make press-private VERSION=v0.52   # the Private disc (the one that is burned), into .../private
-make check                         # host tests
-```
-
 ## Public release
 
-**v0.45** requires an analog DualShock, lets the left stick drive the
-carousel, moves PSXcel to the end of the carousel and carries the newest build of
-every program from its repository's main. See [the changelog](CHANGELOG.md).
+**v0.61** includes NitroXide 0.6.2 and VoXide 0.4.3. The browser and download
+share the same nine titles. See [the changelog](CHANGELOG.md).
+
+Set RELEASE_INPUTS to the directory containing scene-public, ART_SRC to the
+cover repositories and RESTORED_ART to the restored games' launcher-art folder.
+Press from the pinned scene manifest with the public covers.
+
+```sh
+make scene-disc EDITION=release/scene/public.ini DISC_VERSION=v0.61 VERSION=v0.61 RESTORED=1 \
+  LAUNCHER_ART='$(PUBLIC_ART)' \
+  REQUIRE_SDK=80d432926e69dc0bc6ac328c3c9b143a8d875754,270dabca7b91ca123a6f435ab8754e56ab3f4af2,e27e5e8b1bea2dfe0b494241c8398a06a0ac0911
+```
 
 The public disc includes Quake 1.06 shareware and excludes Half-Life.
 Every deployment updates both the BIN/CUE download and the playable browser
@@ -33,7 +32,7 @@ disc. Stage them from the same tested image:
 
 ```sh
 disc-tools deploy-public \
-  --cue "/path/to/PSoXide Demo Disc v0.45.cue" --version v0.45 \
+  --cue "/path/to/PSoXide Demo Disc v0.61.cue" --version v0.61 \
   --emulator ../PSoXide-emulator --out /path/to/new-release --publish
 ```
 
@@ -49,7 +48,7 @@ disc packs to 178 MiB, one file). The pin in `release-components.json` must be a
 Omit `--publish` to prepare packages for review. `make release-public` runs the
 whole sequence below, both itch channels.
 
-After upload, check both live pages: launch Cortex from the browser carousel,
+After upload, check both live pages: launch NitroXide from the browser carousel,
 check music and input, and confirm the downloadable version. Keep the existing
 page colours unless a change is requested. Update both pages' player-facing
 changelogs when gameplay changes ship.
